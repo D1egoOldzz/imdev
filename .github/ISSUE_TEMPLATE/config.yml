@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Acessar plataforma IMDEV
+    url: https://imdev.pro/
+    about: Comece a praticar gratuitamente no navegador
+  - name: Validar um certificado
+    url: https://imdev.pro/validar-certificado
+    about: Consulte a autenticidade de um certificado pelo código ou link
